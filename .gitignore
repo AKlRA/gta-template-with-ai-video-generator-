@@ -1,0 +1,8 @@
+.env
+.env.*
+!.env.example
+node_modules/
+.shopify/
+*.log
+.DS_Store
+tmp/
