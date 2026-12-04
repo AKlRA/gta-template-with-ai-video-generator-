@@ -63,8 +63,8 @@ Shopify CLI app (current Remix/React Router template, to confirm via the Dev MCP
 | +10–15 | Phase 2 app (mock first, then the real provider), handover docs |
 
 ## 7. Blocking questions
-1. **The API key you pasted (`cc_…`): which service is it?** I couldn't match the `cc_` prefix to any known provider. I need the name and the docs URL. I haven't sent the key anywhere and it's **not** in the repo. It will go into `.env` / app secrets only. It's now in this chat transcript, so rotate it before production.
-2. **Reference video:** the client says they're sharing it, but it wasn't in the upload. Please send it.
+1. **AI provider.** The key we were given is for cleanapis.com. I checked its `/v1/models` list: it only has text/chat models (GPT, Claude, Gemini, Qwen and similar) and **no video or image generation** endpoints, so it can't make the videos. It also looks like an unofficial token reseller, which makes it a poor fit for production or for customer selfies. Next step: open a fal.ai account (Kling 4.0 Reference, Veo 3.1 Lite) or a Gemini API key in the client's name. The key is not in the repo.
+2. **Reference video:** received. It's 12.7 s at 9:16: a stage close-up, the crowd, a blue-lit back view, the mic close-up, the flannel back print, then a wide arena shot. It's the first template ("Headliner").
 3. **Store access:** a collaborator request for the live store, or should I start on a development store?
 4. **Pricing:** are the suggested figures in `docs/quotation.md` in line with our rates? Who handles MVP fulfilment, us or the client's team?
 5. **Portfolio links** for section 10 of the quotation.

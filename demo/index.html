@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lucci Locs Demo Store</title>
+<meta name="description" content="Lucci Locs storefront and AI Studio demo: classic Locs sunglasses, streetwear and personalised AI stage videos.">
+<meta property="og:title" content="Lucci Locs: Home of the Locs">
+<meta property="og:description" content="Classic Locs sunglasses and streetwear. Put yourself on the headline stage with AI Studio.">
+<meta property="og:image" content="assets/still_0.3.jpg">
+<meta name="theme-color" content="#0e0c0b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Lucci Locs","url":"https://www.luccilocs.com","logo":"https://www.luccilocs.com/logo.png","sameAs":["https://www.instagram.com/luccilocs"]}</script>
+</head>
+<body>
+<div class="announce">Free US shipping on orders over $75. New: AI Studio stage videos.</div>
+<header class="hdr">
+  <div class="in">
+    <a href="#home" class="logo" aria-label="Lucci Locs home">LUCCI <span>LOCS</span></a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#shop" data-nav="shop">Shop</a>
+      <a href="#studio" data-nav="studio" class="studio">AI Studio</a>
+      <a href="#lookbook" data-nav="lookbook">Lookbook</a>
+      <a href="#hub" data-nav="hub">The Hub</a>
+      <a href="#about" data-nav="about">About</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+    <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+    <button class="icon-btn" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+    <button class="icon-btn" id="cartBtn" aria-label="Open cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count" id="cartCount" hidden>0</span></button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HOME -->
+<section data-page="home">
+  <div class="hero">
+    <div class="sky"></div>
+    <svg class="palms" id="palms" viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
+    <div class="band"><div class="wrap in">
+      <div>
+        <h1>Classic Locs. <em>Built for the stage.</em></h1>
+        <p class="lede">The flat-top shades worn by OGs and hip hop artists since the 80s, plus the beanies, flannels and jerseys that go with them.</p>
+        <div class="ctas"><a class="btn white" href="#shop">Shop sunglasses</a><a class="btn ghost" href="#studio" style="color:#fff;border-color:#fff">Make your stage video</a></div>
+      </div>
+      <div class="phone">
+        <video src="assets/template-headliner.mp4" poster="assets/still_0.3.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Lucci Locs stage promo video"></video>
+        <div class="tag"><span><b>Headliner</b><br>AI Studio template</span><a class="btn sun" href="#studio-headliner" style="min-height:38px;padding:0 14px;font-size:13px">Star in it</a></div>
+      </div>
+    </div></div>
+  </div>
+
+  <div class="band"><div class="wrap">
+    <div class="head-row"><h2>New drops</h2><a class="link" href="#shop">Shop all</a></div>
+    <div class="grid" id="homeNew"></div>
+  </div></div>
+
+  <div class="band" style="padding-top:0"><div class="wrap">
+    <div class="head-row"><h2>Shop by category</h2></div>
+    <div class="cats" id="homeCats"></div>
+  </div></div>
+
+  <div class="promo band grain"><div class="wrap in">
+    <div>
+      <h2>Put yourself on the headline stage</h2>
+      <ol class="steps"><li>Pick a viral template</li><li>Upload one or two selfies</li><li>Get a 12-second video of you, rocking Locs</li></ol>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center"><a class="btn" href="#studio-headliner">Create mine for $19</a><span style="font-weight:600">or 3 videos for $45</span></div>
+    </div>
+    <div class="shots"><img src="assets/still_0.3.jpg" alt="Performer in Lucci Locs beanie and shades on stage" loading="lazy"><img src="assets/still_9.6.jpg" alt="Lucci Locs flannel back print" loading="lazy"><img src="assets/still_11.8.jpg" alt="Arena stage from above" loading="lazy"></div>
+  </div></div>
+
+  <div class="story dark band"><div class="wrap in">
+    <img src="assets/still_6.5.jpg" alt="Performer in Lucci Locs flannel holding a microphone" loading="lazy">
+    <div>
+      <h2>Home of the Lucci Locs</h2>
+      <p class="lede" style="margin-top:18px">These classic shades were worn by original gangsters and hip hop artists in the 80s and early 90s. We kept the flat top, the wrap and the dark lens, and built a full wardrobe around them.</p>
+      <div class="facts"><div><b>$25</b>Signature Locs</div><div><b>100%</b>UV400 lenses</div><div><b>1988</b>The look began</div></div>
+      <p class="sample" style="margin-top:16px">Figures are placeholders until the client confirms them.</p>
+    </div>
+  </div></div>
+
+  <div class="band"><div class="wrap">
+    <div class="head-row"><h2>Worn and reviewed</h2><span class="sample">Sample reviews. Verified reviews come from the reviews app at launch.</span></div>
+    <div class="reviews" id="homeReviews"></div>
+  </div></div>
+
+  <div class="news dark band"><div class="wrap in">
+    <div><h2>First on the drop list</h2><p class="lede" style="margin-top:12px">Early access to limited drops and new AI templates.</p></div>
+    <form class="inline-form js-demo-form" data-msg="You're on the list (demo, nothing was sent)."><label class="sample" for="nl" style="flex-basis:100%">Email address</label><input type="email" id="nl" required placeholder="you@email.com"><button class="btn sun">Join</button></form>
+  </div></div>
+</section>
+
+<!-- SHOP -->
+<section data-page="shop" hidden>
+  <div class="band"><div class="wrap">
+    <h1 style="font-size:clamp(40px,6vw,72px);margin-bottom:24px">Shop all</h1>
+    <div class="shop-top">
+      <div class="chips" id="chips" role="tablist" aria-label="Category"></div>
+      <div class="shop-tools"><label class="sample" for="q" hidden>Search</label><input type="search" id="q" placeholder="Search products"><label for="sort" hidden>Sort</label><select id="sort"><option value="feat">Featured</option><option value="low">Price, low to high</option><option value="high">Price, high to low</option><option value="new">Newest</option></select></div>
+    </div>
+    <div class="grid" id="shopGrid"></div>
+    <p class="empty" id="shopEmpty" hidden>No products match. Try another search.</p>
+  </div></div>
+</section>
+
+<!-- PRODUCT -->
+<section data-page="product" hidden><div class="band"><div class="wrap" id="pdp"></div></div>
+  <div class="band" style="padding-top:0"><div class="wrap"><div class="head-row"><h2>Complete the look</h2></div><div class="grid" id="ctl"></div></div></div>
+</section>
+
+<!-- STUDIO GRID -->
+<section data-page="studio" hidden>
+  <div class="studio-hero band"><div class="glow"></div><div class="wrap">
+    <h1 style="max-width:12ch">AI Studio</h1>
+    <p class="lede" style="margin-top:16px">Pick a template, upload a selfie and we make a short video of you in Lucci Locs. $19 per video or a 3-pack for $45. No subscription.</p>
+    <div class="tpl-grid" id="tplGrid"></div>
+  </div></div>
+  <div class="dark band" style="background:#16111a"><div class="wrap">
+    <h2>How the production version works</h2>
+    <p class="lede" style="margin-top:12px">This demo renders a preview in your browser. On the live store each paid order runs through this pipeline automatically.</p>
+    <div class="pipe">
+      <div><i>1</i><b>Order paid</b><span>Shopify checkout with selfies and consent on the order</span></div>
+      <div><i>2</i><b>AI model</b><span>Kling 4.0 Reference or Gemini Omni puts the customer's face on the performer</span></div>
+      <div><i>3</i><b>Brand pass</b><span>Lucci Locs product check, then the luccilocs.com watermark</span></div>
+      <div><i>4</i><b>Delivered</b><span>Email with a private link to watch, download and share</span></div>
+      <div><i>5</i><b>Auto delete</b><span>Selfies removed 7 days after delivery</span></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- STUDIO TEMPLATE -->
+<section data-page="studio-headliner" hidden>
+  <div class="band"><div class="wrap">
+    <p style="margin-bottom:10px"><a class="link" href="#studio">AI Studio</a> / Headliner</p>
+    <div class="maker">
+      <div class="stage">
+        <div class="screen" id="screen">
+          <video id="tplVideo" src="assets/template-headliner.mp4" poster="assets/still_0.3.jpg" autoplay muted loop playsinline preload="metadata"></video>
+          <canvas id="renderCanvas" width="540" height="960" hidden></canvas>
+          <video id="resultVideo" controls playsinline hidden></video>
+          <span class="label" id="screenLabel">Template preview</span>
+        </div>
+      </div>
+      <div class="flow">
+        <div>
+          <h1 style="font-size:clamp(40px,5vw,64px)">Headliner</h1>
+          <p class="lede" style="margin-top:10px">A sold-out arena, the crowd's hands up and you on the mic in Lucci Locs. 12 seconds, vertical 9:16, ready for Reels and TikTok.</p>
+          <p class="price" style="margin-top:12px">$19 <span class="sample" style="font-weight:500">per video, delivered by email within 24 hours</span></p>
+        </div>
+
+        <div class="panel" id="p1"><h3><span class="n">1</span>Upload your selfies</h3>
+          <label class="drop" id="drop" for="selfieInput"><b>Tap to add photos, or drop them here</b><span class="sample">1 to 2 photos. JPG, PNG or HEIC, up to 10 MB each.</span></label>
+          <input type="file" id="selfieInput" accept="image/*" multiple hidden>
+          <div class="thumbs" id="thumbs"></div>
+          <div class="tips"><div><b>Face the camera.</b> Shoulders up, eyes level.</div><div><b>Good light.</b> Daylight from the front works best.</div><div><b>No hat or shades.</b> We add the Locs.</div></div>
+        </div>
+
+        <div class="panel" id="p2"><h3><span class="n">2</span>Line up your Locs</h3>
+          <div class="fit">
+            <canvas id="fitCanvas" width="600" height="800" aria-label="Drag the sunglasses onto your eyes"></canvas>
+            <div style="display:grid;gap:14px">
+              <p class="sample">Drag the shades over your eyes. On the live store the AI model fits them for you.</p>
+              <label class="range">Size<input type="range" id="fitSize" min="20" max="90" value="52"></label>
+              <label class="range">Tilt<input type="range" id="fitTilt" min="-25" max="25" value="0"></label>
+              <label class="range" for="stageName">Name on the marquee<input type="text" id="stageName" maxlength="16" placeholder="e.g. Big Mike"></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="panel" id="p3"><h3><span class="n">3</span>Confirm and pay</h3>
+          <label class="check"><input type="checkbox" id="c18"> I'm 18 or older.</label>
+          <label class="check"><input type="checkbox" id="cConsent"> These photos are of me and I consent to AI processing. Photos are deleted 7 days after delivery.</label>
+          <div class="paybox" id="paybox">
+            <label class="payopt on"><input type="radio" name="pay" value="single" checked><b>$19</b><span>One video</span></label>
+            <label class="payopt"><input type="radio" name="pay" value="pack"><b>$45</b><span>3 credits, $15 each</span></label>
+          </div>
+          <button class="btn sun block" id="genBtn" disabled>Pay and generate (demo)</button>
+          <p class="sample" id="genHint">Add a selfie and tick both boxes to continue. No card is charged in this demo.</p>
+        </div>
+
+        <div class="panel" id="p4" hidden><h3><span class="n">4</span><span id="p4title">Rendering your video</span></h3>
+          <div class="progress"><div class="bar"><i id="bar"></i></div>
+            <ol class="stagelist" id="stagelist"><li>Reading your selfies</li><li>Placing you on stage</li><li>Fitting your Lucci Locs</li><li>Adding the crowd and lights</li><li>Watermarking luccilocs.com</li></ol></div>
+          <div class="result-actions" id="resultActions" hidden>
+            <a class="btn" id="dlBtn" download="lucci-locs-headliner.mp4">Download video</a>
+            <button class="btn ghost" id="shareBtn">Share</button>
+            <button class="btn ghost" id="againBtn">Make another</button>
+          </div>
+          <p class="note" id="engineNote">Demo engine: this preview is composed in your browser from your selfie and the template footage. The paid version uses an AI video model to put your face on the performer.</p>
+        </div>
+      </div>
+    </div>
+  </div></div>
+</section>
+
+<!-- LOOKBOOK -->
+<section data-page="lookbook" hidden>
+  <div class="band"><div class="wrap">
+    <div class="head-row"><div><h1 style="font-size:clamp(40px,6vw,72px)">Lookbook</h1><p class="lede" style="margin-top:10px">Tap a dot to shop the piece.</p></div><span class="sample">Stills from the Lucci Locs stage film.</span></div>
+    <div class="looks" id="looks"></div>
+  </div></div>
+  <div class="band" style="background:var(--soft)"><div class="wrap">
+    <div class="head-row"><h2>Reviews</h2><span class="sample">Sample reviews. Live store shows verified buyers only.</span></div>
+    <div class="reviews" id="lbReviews"></div>
+  </div></div>
+</section>
+
+<!-- HUB -->
+<section data-page="hub" hidden>
+  <div class="hub-hero band"><div class="wrap in">
+    <div>
+      <div class="ep-tabs" id="epTabs"></div>
+      <h1 id="epTitle" style="font-size:clamp(40px,6vw,80px)">Episode 1</h1>
+      <p class="lede" id="epText" style="margin-top:14px;color:#d7e0f0"></p>
+      <p style="margin-top:24px;font-weight:700">Early access drop opens in</p>
+      <div class="countdown" id="countdown"></div>
+    </div>
+    <div class="phone" style="border-color:#06101f"><video id="epVideo" src="assets/template-headliner.mp4" poster="assets/still_11.8.jpg" muted loop playsinline controls preload="metadata"></video></div>
+  </div></div>
+  <div class="band"><div class="wrap">
+    <div class="hub-cards">
+      <div class="hub-card a"><h3>Unlock your code</h3><p>Scanned from the video? Enter your email to reveal this episode's code.</p>
+        <form class="inline-form" id="unlockForm"><label for="unlockEmail" class="sample" style="color:#fff;flex-basis:100%">Email address</label><input type="email" id="unlockEmail" required placeholder="you@email.com" style="border-color:#fff"><button class="btn">Unlock</button></form>
+        <div id="codeOut" hidden><p style="font-weight:700">15% off the early drop:</p><span class="code" id="codeVal"></span></div>
+      </div>
+      <div class="hub-card b"><h3>Star in the episode</h3><p>Make your own Headliner video with the same stage, lights and crowd.</p><a class="btn" href="#studio-headliner" style="justify-self:start">Open AI Studio</a></div>
+      <div class="hub-card c"><h3>This episode's QR</h3><p class="sample" style="color:#bbb">Print-ready QR for the video. Each episode has its own link and UTM tags.</p><div class="qr" id="qrBox"></div></div>
+    </div>
+  </div></div>
+</section>
+
+<!-- ABOUT -->
+<section data-page="about" hidden>
+  <div class="dark band"><div class="wrap split">
+    <div><h1 style="font-size:clamp(44px,7vw,90px)">Our story</h1>
+      <div class="prose" style="color:#ddd3cd;margin-top:24px">
+        <p>Lucci Locs started with one pair of shades: the flat-top, dark-lens Locs that defined West Coast style in the 80s and early 90s.</p>
+        <p>We make them the way they were made then, black frame, dark lens, nothing extra. Around them we build what you'd actually wear to the show: beanies, flannels, jerseys and shorts.</p>
+        <p>Our vision is simple. Keep the classic alive, put it on new faces and give our community a stage, on the street, in our videos and now in AI Studio.</p>
+        <p class="sample">Placeholder copy. The final brand story comes from the client.</p>
+      </div></div>
+    <img src="assets/still_4.5.jpg" alt="Performer on stage facing the crowd" loading="lazy">
+  </div></div>
+</section>
+
+<!-- CONTACT -->
+<section data-page="contact" hidden>
+  <div class="band"><div class="wrap split">
+    <div><h1 style="font-size:clamp(40px,6vw,72px)">Contact us</h1><p class="lede" style="margin:12px 0 24px">Questions about an order, sizing or an AI video? We reply within one business day.</p>
+      <form class="form js-demo-form" data-msg="Thanks. Demo form, no message was sent.">
+        <div class="row"><label>Name<input type="text" id="cName" required></label><label>Email<input type="email" id="cEmail" required></label></div>
+        <label>Order number (optional)<input type="text" id="cOrder"></label>
+        <label>Topic<select id="cTopic"><option>Order and shipping</option><option>Returns</option><option>AI Studio video</option><option>Wholesale</option></select></label>
+        <label>Message<textarea id="cMsg" rows="5" required></textarea></label>
+        <button class="btn" style="justify-self:start">Send message</button>
+      </form>
+    </div>
+    <div class="info">
+      <div><b>Customer support</b>support@luccilocs.com<br>Mon to Fri, 9am to 5pm PT</div>
+      <div><b>Shipping</b>US orders ship in 1 to 2 business days. Free over $75.</div>
+      <div><b>Returns</b>30 days on unworn items. AI videos are final once delivered.</div>
+      <div><b>Follow</b><div class="socials" style="margin-top:8px"><a href="https://www.instagram.com/luccilocs">Instagram</a><a href="#contact">TikTok</a><a href="#contact">YouTube</a></div></div>
+      <details><summary>How long does an AI video take?</summary><p>Usually under an hour, always within 24 hours. You get an email with a private link.</p></details>
+      <details><summary>Can I use my video on social media?</summary><p>Yes. Download it and post it anywhere. Please keep the watermark.</p></details>
+      <details><summary>What happens to my photos?</summary><p>They're used only for your video and deleted automatically 7 days after delivery.</p></details>
+      <p class="sample">Support details are placeholders.</p>
+    </div>
+  </div></div>
+</section>
+
+<!-- CHECKOUT -->
+<section data-page="checkout" hidden>
+  <div class="band"><div class="wrap co" id="co"></div></div>
+</section>
+</main>
+
+<footer class="ftr band"><div class="wrap">
+  <div class="cols">
+    <div><a href="#home" class="logo" style="color:#fff">LUCCI <span>LOCS</span></a><p style="margin-top:12px;max-width:34ch">Classic Locs sunglasses and streetwear. Home of the Lucci Locs.</p></div>
+    <div><h4>Shop</h4><ul><li><a href="#shop">Sunglasses</a></li><li><a href="#shop">Hats</a></li><li><a href="#shop">Jerseys</a></li><li><a href="#shop">Shorts</a></li><li><a href="#shop">Accessories</a></li></ul></div>
+    <div><h4>Brand</h4><ul><li><a href="#studio">AI Studio</a></li><li><a href="#lookbook">Lookbook</a></li><li><a href="#hub">The Hub</a></li><li><a href="#about">About</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="#contact">Contact</a></li><li><a href="#contact">Shipping</a></li><li><a href="#contact">Returns</a></li><li><a href="#contact">Privacy</a></li></ul></div>
+  </div>
+  <div class="base"><span>&copy; 2026 Lucci Locs</span><span>Design demo. Prices, reviews and copy are samples.</span></div>
+</div></footer>
+
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden aria-label="Cart">
+  <div class="top"><h3>Your cart</h3><button class="icon-btn" id="closeCart" aria-label="Close cart"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <div class="lines" id="lines"></div>
+  <div class="foot" id="cartFoot"></div>
+</aside>
+<div class="toast" id="toast" hidden role="status"></div>
+<div class="demo-flag">Demo build</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/qrcode-generator/1.4.4/qrcode.min.js" defer></script>
+<script src="app.js" defer></script>
+<script src="studio.js" defer></script>
+</body>
+</html>
