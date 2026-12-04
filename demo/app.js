@@ -248,6 +248,17 @@ function toast(msg) { const t = $('#toast'); t.textContent = msg; t.hidden = fal
 $$('.js-demo-form').forEach(f => f.addEventListener('submit', e => { e.preventDefault(); toast(f.dataset.msg); f.reset(); }));
 $('#menuBtn').onclick = () => { const o = $('#nav').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); };
 
+/* ---------- downloads inside the Claude artifact viewer (plain links elsewhere) ---------- */
+let dlApi = null;
+if (window.claude?.use) window.claude.use('downloads').then(d => dlApi = d).catch(() => {});
+document.addEventListener('click', async e => {
+  const a = e.target.closest('a[download]');
+  if (!a || !dlApi || !a.href) return;
+  e.preventDefault();
+  try { const blob = await (await fetch(a.href)).blob(); await dlApi.save({filename: a.getAttribute('download'), data: blob}); toast('Saved'); }
+  catch (err) { if (err?.code !== 'declined') toast('Couldn\'t save here. Long-press or right-click the video to save it.'); }
+});
+
 /* ---------- router ---------- */
 function route() {
   const h = (location.hash || '#home').slice(1);
