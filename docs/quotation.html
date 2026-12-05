@@ -1,153 +1,254 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
-<title>Lucci Locs Proposal and Quotation</title>
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<title>AXORAA Quotation: Lucci Locs</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-@page{size:Letter;margin:16mm 16mm 18mm}
+@page{size:A4;margin:0}
 *{box-sizing:border-box}
-body{margin:0;font:10pt/1.5 Inter,Arial,sans-serif;color:#1a1614}
-h1,h2{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.02;margin:0}
-h1{font-size:40pt}
-h2{font-size:17pt;margin:22px 0 8px;break-after:avoid}
-h3{font-size:11pt;margin:14px 0 6px;break-after:avoid}
-p{margin:0 0 8px}
-.cover{background:linear-gradient(135deg,#120d14 0%,#3a1450 45%,#ff2f7d 85%,#ff7a2f 100%);color:#fff;border-radius:10px;padding:28px 30px;margin-bottom:18px}
-.cover .k{font-weight:700;font-size:9.5pt;color:#ffd0a8;margin-bottom:10px}
-.cover p{color:#f3e6ee;max-width:60ch;margin-top:12px}
-.meta{display:flex;gap:28px;margin-top:18px;font-size:9pt;color:#fff}
-.meta b{display:block;font-size:12pt}
-table{width:100%;border-collapse:collapse;margin:6px 0 10px;break-inside:auto}
-tr{break-inside:avoid}
-th{text-align:left;font-size:8.5pt;color:#6b625d;font-weight:600;border-bottom:1.5px solid #1a1614;padding:6px 8px}
-td{border-bottom:1px solid #e6e1dc;padding:7px 8px;vertical-align:top}
-td.n,th.n{text-align:right;white-space:nowrap}
-tr.tot td{font-weight:800;border-bottom:1.5px solid #1a1614;background:#fff4ee}
-.price{font-weight:800;white-space:nowrap}
-.pk{break-inside:avoid;display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:8px 0 6px}
-.pk div{border:1.5px solid #e6e1dc;border-radius:8px;padding:12px}
-.pk div.rec{border-color:#ff2f7d;background:#fff3f8}
-.pk b{font-family:Anton,Impact,sans-serif;font-weight:400;font-size:22pt;display:block;line-height:1.1}
-.pk small{color:#6b625d;font-size:8.5pt}
-.pk .tag{display:inline-block;font-size:7.5pt;font-weight:700;color:#fff;background:#ff2f7d;border-radius:99px;padding:2px 7px;margin-bottom:4px}
-.call{background:#fff6ef;border-left:3px solid #ff7a2f;padding:10px 12px;border-radius:4px;margin:8px 0}
-ol,ul{margin:0 0 8px;padding-left:18px}
-li{margin-bottom:5px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.small{font-size:8.5pt;color:#6b625d}
-.brk{break-before:page}
+html,body{margin:0;padding:0}
+body{font:8.6pt/1.5 Inter,Arial,sans-serif;color:#1b1b1b;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+:root{--lime:#d2ff1f;--olive:#4a6a00;--card:#f4f4f4;--line:#e3e3e3;--limecard:#f5f8ec;--limeline:#dbe8b8;--ink:#111}
+.page{width:210mm;height:297mm;padding:20mm 19mm 0;position:relative;overflow:hidden;break-after:page;background:#fff}
+.page:last-child{break-after:auto}
+.mono{font-family:"JetBrains Mono",monospace}
+.top{display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:26px}
+.logo{font-family:"Inter Tight";font-weight:800;font-size:15pt;letter-spacing:.02em}
+.logo sup{color:var(--olive);font-size:9pt;vertical-align:4px}
+.sec{font-family:"JetBrains Mono";font-size:7.5pt;letter-spacing:.25em;color:#555}
+.foot{position:absolute;left:19mm;right:19mm;bottom:12mm;border-top:1px solid var(--line);padding-top:10px;display:flex;justify-content:space-between;font-family:"JetBrains Mono";font-size:7.5pt;letter-spacing:.12em;color:#555}
+.eyebrow{font-family:"JetBrains Mono";font-size:8pt;letter-spacing:.32em;color:var(--olive);margin:0 0 4px}
+h2{font-family:"Inter Tight";font-weight:800;font-size:19pt;letter-spacing:-.04em;line-height:1.05;margin:0 0 4px;text-transform:uppercase}
+.lead{margin:0 0 14px;color:#333}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:11px 13px}
+.card.l{background:var(--limecard);border-color:var(--limeline)}
+.card h4{font-family:"JetBrains Mono";font-weight:700;font-size:7.8pt;letter-spacing:.08em;margin:0 0 5px;text-transform:uppercase;display:flex;gap:7px;align-items:center}
+.card.l h4{color:var(--olive)}
+.card p,.card ul{margin:0;color:#333}
+.card ul{padding-left:14px}
+.card li{margin-bottom:2px}
+.tag{font-family:"JetBrains Mono";font-size:6.5pt;font-weight:700;background:var(--lime);color:#111;border-radius:99px;padding:2px 7px;letter-spacing:.06em}
+.sub{font-family:"JetBrains Mono";font-size:7.8pt;letter-spacing:.3em;color:var(--olive);margin:16px 0 8px}
+.tbl{border-radius:10px;overflow:hidden;border:1px solid var(--line)}
+.tbl .hd{background:#111;color:#fff;display:flex;justify-content:space-between;align-items:center;padding:11px 14px}
+.tbl .hd b{font-family:"Inter Tight";font-size:10.5pt;font-weight:700}
+.tbl .hd span{font-family:"JetBrains Mono";color:var(--lime);font-weight:700;font-size:10pt}
+table{width:100%;border-collapse:collapse}
+th{background:#e9e9e9;font-family:"JetBrains Mono";font-weight:500;font-size:6.8pt;letter-spacing:.14em;text-align:left;padding:7px 12px;text-transform:uppercase;color:#333}
+td{padding:7px 12px;border-top:1px solid var(--line);vertical-align:top}
+td:first-child{font-weight:600}
+.r{text-align:right;white-space:nowrap;font-family:"JetBrains Mono";font-weight:700}
+tr.g td{background:var(--limecard)}
+tr.g td:first-child{color:var(--olive)}
+.tight td{padding:5.5px 12px}
+.tight .sub{margin:12px 0 7px}
+tr.subt td{background:#fafafa;font-family:"JetBrains Mono";font-size:7.5pt;letter-spacing:.06em}
+.tbl .ft{background:#111;color:#fff;display:flex;justify-content:space-between;padding:10px 14px;font-family:"JetBrains Mono";font-size:7.8pt;letter-spacing:.1em}
+.tbl .ft span{color:var(--lime);font-weight:700;font-size:10pt}
+.steps{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.steps div{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:9px 10px}
+.steps i{font-style:normal;font-family:"JetBrains Mono";font-weight:700;color:var(--olive);font-size:7.5pt;display:block;margin-bottom:3px}
+.steps b{display:block;font-size:8.2pt;line-height:1.3}
+.black{background:#111;color:#fff;border-radius:10px;padding:14px 16px;display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.black .k{font-family:"JetBrains Mono";color:var(--lime);letter-spacing:.25em;font-size:7.5pt;margin-bottom:4px}
+.black h3{font-family:"Inter Tight";font-weight:800;font-size:12.5pt;margin:0 0 4px}
+.black p{margin:0;color:#c9c9c9}
+.black ul{margin:0;padding:0;list-style:none;font-family:"JetBrains Mono";font-size:7.6pt;color:#e9e9e9}
+.black li{margin-bottom:5px}
+.black li::before{content:"\2192  ";color:var(--lime)}
+.time{border:1px solid var(--line);border-radius:10px;padding:4px 14px}
+.time .row{display:grid;grid-template-columns:34px 1fr;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}
+.time .row:last-child{border:0}
+.time .n{font-family:"JetBrains Mono";font-weight:700;color:var(--olive);font-size:11pt}
+.time b{font-family:"Inter Tight";font-weight:800;font-size:9pt;text-transform:uppercase}
+.time .w{font-family:"JetBrains Mono";font-size:6.8pt;letter-spacing:.2em;color:var(--olive);display:block;margin:1px 0 2px}
+.small{font-size:7.4pt;color:#555}
+.sign{display:grid;grid-template-columns:1fr 1fr;gap:9px;margin-top:8px}
+.sign .card{padding:12px 13px}
+.box{display:inline-block;width:120px;height:20px;border:1px solid var(--olive);background:#f1f6e0;vertical-align:middle;margin-left:6px}
+.box.s{width:70px}
+/* cover */
+.cover{background:#0c0c0c;color:#fff;background-image:radial-gradient(circle at 70% 45%,rgba(160,200,20,.10),transparent 45%),radial-gradient(rgba(255,255,255,.06) 1px,transparent 1px);background-size:auto,22px 22px}
+.cover .top{border-color:#262626}
+.cover .sec{color:#aaa}
+.cover .logo sup{color:var(--lime)}
+.pill{display:inline-block;font-family:"JetBrains Mono";font-size:7.6pt;letter-spacing:.24em;color:var(--lime);border:1px solid #4d5d10;background:rgba(210,255,31,.06);border-radius:99px;padding:7px 15px;margin:70mm 0 18px}
+.cover h1{font-family:"Inter Tight";font-weight:900;font-size:36pt;letter-spacing:-.045em;line-height:.98;margin:0 0 16px;text-transform:uppercase}
+.cover h1 span{color:var(--lime)}
+.cover .intro{font-size:11pt;line-height:1.6;color:#cfcfcf;max-width:165mm;margin:0 0 16px}
+.cover .intro b{color:#fff}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:22px}
+.chips span{font-family:"JetBrains Mono";font-size:7pt;border:1px solid #333;border-radius:99px;padding:5px 10px;color:#ddd}
+.chips span::before{content:"+ ";color:var(--lime)}
+.issue{border:1px solid #2a2a2a;border-radius:12px;padding:18px 22px;display:grid;grid-template-columns:1fr 1fr;gap:20px;background:rgba(255,255,255,.015)}
+.issue .k{font-family:"JetBrains Mono";font-size:6.8pt;letter-spacing:.22em;color:#888;margin-bottom:6px}
+.issue b{font-family:"JetBrains Mono";font-size:9pt}
+.issue p{margin:2px 0;color:#aaa;font-size:7.8pt}
+.issue .val{font-family:"JetBrains Mono";color:var(--lime);font-weight:700;font-size:13pt;margin-top:4px}
+.cover .foot{border-color:#262626;color:#bbb}
+.cover .foot a{color:var(--lime);text-decoration:none}
 </style></head><body>
 
-<div class="cover">
-  <div class="k">Proposal and quotation</div>
-  <h1>Lucci Locs<br>Shopify redesign + AI Studio</h1>
-  <p>A new premium streetwear storefront on the existing Shopify store, with an 80s Miami-inspired look, plus AI video templates that put customers on stage in Lucci Locs.</p>
-  <div class="meta"><div><b>5 Dec 2026</b>Date</div><div><b>2–3 weeks</b>Website + AI MVP</div><div><b>30 days</b>Quote valid</div></div>
-</div>
+<!-- PAGE 1: COVER -->
+<section class="page cover">
+  <div class="top"><div class="logo">AXORAA<sup>&copy;</sup></div><div class="sec">PROJECT_QUOTATION</div></div>
+  <div class="pill">SHOPIFY COMMERCE &amp; AI VIDEO STUDIO</div>
+  <h1>Commercial<br><span>Quotation</span></h1>
+  <p class="intro">Scope for <b>Lucci Locs</b>: a redesign of the existing <b>Shopify store</b> into a premium streetwear experience with a Vice City inspired look, plus an <b>AI Viral Template Studio</b> where customers upload selfies and get a personalised video featuring Lucci Locs sunglasses.</p>
+  <div class="chips"><span>Shopify Theme, Not Custom Code</span><span>7 Pages</span><span>AI Video MVP</span><span>QR Interactive Hub</span><span>Full Ownership</span></div>
+  <div class="issue">
+    <div><div class="k">ISSUED BY</div><b>AXORAA</b><p>info.axoraa@gmail.com</p><p>www.axoraa.tech</p><p>+91 8277630021</p><p>Bengaluru, KA, India</p></div>
+    <div><div class="k">PREPARED FOR</div><b>Lucci Locs</b><p>luccilocs.com, United States</p><div class="k" style="margin-top:14px">PROJECT VALUATION</div><div class="val">$3,500 USD</div><b style="font-size:8pt">Delivery: 2&ndash;3 Weeks</b></div>
+  </div>
+  <div class="foot"><span>AXORAA<br><br>URL: <a>https://www.axoraa.tech/</a></span><span style="text-align:right">DATE OF ISSUE<br><br>DECEMBER 05, 2026 // BENGALURU, IN</span></div>
+</section>
 
-<h2>1. Summary</h2>
-<p>We will redesign the existing Shopify store at luccilocs.com. It <b>stays on Shopify</b>: products, customers, orders and the domain stay where they are. The design combines a clean, bold streetwear layout with a Vice City / 80s Miami look: sunset gradients, neon pink and cyan, palm silhouettes and bold condensed type.</p>
-<p>We also add an <b>AI Studio</b>. Customers pick a viral video template, upload 1–2 selfies and pay, and they get a personalised video featuring Lucci Locs sunglasses and a subtle luccilocs.com watermark.</p>
-<div class="call">Every page customers see is a custom Shopify theme that the team edits in the normal Shopify theme editor. Only the automated AI generation, which Shopify can't do on its own, runs in a small private Shopify app installed on the client's store and owned by the client.</div>
+<!-- PAGE 2: SCOPE -->
+<section class="page">
+  <div class="top"><div class="logo">AXORAA<sup>&copy;</sup></div><div class="sec">SECTION_01 // WEBSITE_SCOPE</div></div>
+  <p class="eyebrow">01 // BRAND UNDERSTANDING &amp; APPROACH</p>
+  <h2>Shopify Redesign Matrix</h2>
+  <p class="lead">A clean, bold, premium streetwear store in the spirit of Shaka Wear, combined with a GTA 6 / Vice City inspired look: sunset gradients, neon accents, palm silhouettes and bold condensed type. Built on the client's <b>existing Shopify store</b>, so products, customers, orders and the domain stay in place.</p>
+  <div class="grid2">
+    <div class="card l"><h4>AXORAA Responsibility</h4><p>Design and build the custom Shopify theme (Online Store 2.0), the AI Studio MVP and the QR Hub; configure payments and shipping; test everything; hand over all files and documentation. Every section is editable by the client's team in the Shopify theme editor.</p></div>
+    <div class="card"><h4>Client Responsibility</h4><p>Shopify plan and any apps, AI tool usage per video, domain, product photos and copy, logo and brand assets, the AI template reference video and confirmation of commercial rights for templates and music.</p></div>
+  </div>
+  <p class="sub">02 // PAGES (7)</p>
+  <div class="grid2">
+    <div class="card"><h4>01 Home</h4><p>Vice City style hero banner (video or image, mobile version), featured products, new drops, shop by category, brand showcase, AI Studio promo, newsletter.</p></div>
+    <div class="card"><h4>02 Shop / Catalog</h4><p>Sunglasses, hats, jerseys, basketball shorts and accessories. Variants with swatches and sizes, search with filters, cart drawer, smooth Shopify checkout with Shop Pay, Apple Pay and Google Pay.</p></div>
+    <div class="card"><h4>03 Lookbook, Gallery &amp; Reviews</h4><p>Premium streetwear visuals with shoppable looks, plus verified customer reviews (reviews app styled to match).</p></div>
+    <div class="card l"><h4>04 AI Viral Template Page <span class="tag">PRIORITY</span></h4><p>Template gallery with preview videos; upload 1&ndash;2 selfies; pay per video or buy a pack; personalised video delivered. Details in Section 02.</p></div>
+    <div class="card"><h4>05 QR Code / Interactive Hub</h4><p>Landing page for the QR codes in the promo video series: exclusive content, early product drops with countdown, unlock/discount reveal. One page per episode, print-ready QR files.</p></div>
+    <div class="card"><h4>06 About Us &middot; 07 Contact Us</h4><p>Brand story and vision. Inquiry form, customer support info, FAQ and social media links.</p></div>
+  </div>
+  <p class="sub">03 // INCLUDED REQUIREMENTS</p>
+  <div class="grid3">
+    <div class="card"><h4>Responsive</h4><p>Designed mobile-first; tested on phone, tablet and desktop.</p></div>
+    <div class="card"><h4>Basic SEO</h4><p>Meta titles and descriptions, social share tags, structured data, alt text, redirects.</p></div>
+    <div class="card"><h4>Payments &amp; Shipping</h4><p>Shopify Payments, Shop Pay, shipping zones and rates, taxes set up.</p></div>
+    <div class="card"><h4>Speed &amp; Checkout</h4><p>Optimised images, lightweight code, fast mobile checkout.</p></div>
+    <div class="card"><h4>Revisions</h4><p>Unlimited reasonable revisions within this scope during development.</p></div>
+    <div class="card l"><h4>Full Ownership</h4><p>Theme, store, domain, assets and files belong to the client. No management fees.</p></div>
+  </div>
+  <div class="foot"><span>AXORAA // LUCCI LOCS</span><span>PAGE 02 // 05</span></div>
+</section>
 
-<h2>2. Quotation</h2>
-<h3>A. Website redesign and development (Shopify theme)</h3>
-<table>
-<tr><th style="width:26%">Area</th><th>Included</th></tr>
-<tr><td><b>Design system</b></td><td>Colours, typography, buttons, cards, grain and gradient effects, mobile-first</td></tr>
-<tr><td><b>Home</b></td><td>Promo hero (video or image, separate mobile media), new drops, featured products, shop by category, brand showcase, AI Studio promo, social strip, newsletter</td></tr>
-<tr><td><b>Shop / Catalog</b></td><td>Sunglasses, hats, jerseys, basketball shorts and accessories collections; filters, sorting and predictive search; product pages with variants, swatches, size guide, zoom and "complete the look"; cart drawer; Shop Pay, Apple Pay and Google Pay</td></tr>
-<tr><td><b>Lookbook and Reviews</b></td><td>Editorial gallery, shoppable looks (tap a product in the photo), verified reviews styled to match</td></tr>
-<tr><td><b>QR / Interactive Hub</b></td><td>One page that changes per video episode: exclusive video, early-access drop with countdown, unlock and discount reveal, print-ready QR code files with tracking</td></tr>
-<tr><td><b>About, Contact</b></td><td>Brand story; contact form, FAQ, support details, social links</td></tr>
-<tr><td><b>Global</b></td><td>Header with mega menu, mobile menu, announcement bar, footer, 404, search, account and policy pages</td></tr>
-<tr><td><b>Technical</b></td><td>Responsive on phone, tablet and desktop; basic SEO (meta, social sharing tags, structured data, redirects); speed optimisation; accessibility basics</td></tr>
-<tr><td><b>Shopify setup</b></td><td>Payments, Shop Pay, shipping zones and rates, taxes, domain and notification emails, configured with the client</td></tr>
-<tr class="tot"><td>Price</td><td class="n">$2,800</td></tr>
-</table>
+<!-- PAGE 3: AI -->
+<section class="page">
+  <div class="top"><div class="logo">AXORAA<sup>&copy;</sup></div><div class="sec">SECTION_02 // AI_VIDEO_STUDIO</div></div>
+  <p class="eyebrow">04 // AI VIDEO GENERATION (FIRST PRIORITY)</p>
+  <h2>AI Viral Template Studio</h2>
+  <p class="lead">The client's reference video becomes the first reusable template, <b>"Headliner"</b>: the customer as a headline performer on an arena stage, wearing Lucci Locs, crowd hands up, 12 seconds, vertical 9:16.</p>
+  <div class="steps">
+    <div><i>01</i><b>Select a template</b></div><div><i>02</i><b>Upload 1&ndash;2 selfies</b></div><div><i>03</i><b>Pay per video or use a pack</b></div><div><i>04</i><b>AI creates the personalised video</b></div><div><i>05</i><b>Lucci Locs merch + luccilocs.com watermark</b></div><div><i>06</i><b>Download &amp; share</b></div>
+  </div>
+  <p class="sub">05 // RECOMMENDED APPROACH</p>
+  <div class="black">
+    <div><div class="k">PHASE 1 // INCLUDED</div><h3>MVP with manual fulfilment</h3><p>Runs entirely on Shopify, with no servers and no monthly cost. Customers order as normal; our team generates each video with the AI model, adds the watermark and emails a download link. It tests demand with real orders before investing in automation.</p></div>
+    <ul><li>Template pages with preview videos</li><li>Reliable selfie upload, attached to the order</li><li>18+ and AI consent checkboxes on every order</li><li>$15&ndash;20 per video or a credit pack</li><li>Fulfilment guide and customer email templates</li><li>New templates added from Shopify admin, no code</li></ul>
+  </div>
+  <p style="margin:8px 0 0" class="small"><b>Phase 2 (automation, see Extras):</b> a private Shopify app that generates, watermarks and delivers each video automatically after payment. The Phase 1 storefront is built so this plugs in without a redesign.</p>
+  <p class="sub">06 // AI MODELS &amp; ESTIMATED COST PER VIDEO</p>
+  <div class="tbl"><table>
+    <tr><th>Model (Provider)</th><th>Best for</th><th>Published rate</th><th class="r">Per 10-sec video</th></tr>
+    <tr class="g"><td>Kling 4.0 Reference (fal.ai)</td><td>Best face likeness from selfies; product images as references. <b>Recommended</b></td><td>$0.157/s at 720p</td><td class="r">~$1.60&ndash;2.40</td></tr>
+    <tr><td>Gemini Omni 1.2 Flash (Google)</td><td>Person and product reference images; lower cost fallback</td><td>~$0.07/s at 720p</td><td class="r">~$0.70&ndash;1.00</td></tr>
+    <tr><td>Veo 3.1 Lite (Google / fal.ai)</td><td>Cheapest; animates a prepared first frame</td><td>$0.03&ndash;0.08/s</td><td class="r">~$0.40&ndash;0.90</td></tr>
+    <tr><td>Face-swap API (e.g. Magic Hour)</td><td>Keeps the original template footage, swaps in the face</td><td>Credit based</td><td class="r">~$1&ndash;3</td></tr>
+  </table></div>
+  <p class="small" style="margin-top:6px">Realistic all-in cost including one retry: <b>about $1&ndash;4 per video</b>, against a $15&ndash;20 selling price. Rates as of late 2026, re-checked before launch. AI accounts are opened in the client's name.</p>
+  <div class="grid2" style="margin-top:10px">
+    <div class="card l"><h4>Scalable Templates</h4><p>Each template is a Shopify product plus a template entry (preview, prompt, price). The client adds new viral templates from the admin.</p></div>
+    <div class="card"><h4>Commercial Permissions</h4><p>The client must own or license each template's reference video and music. Templates copied from other creators or platforms may not be cleared for commercial use; we flag each one before launch.</p></div>
+  </div>
+  <div class="foot"><span>AXORAA // LUCCI LOCS</span><span>PAGE 03 // 05</span></div>
+</section>
 
-<h3>B. AI video template feature</h3>
-<table>
-<tr><th style="width:24%">Option</th><th>What it is</th><th class="n">Price</th><th class="n">Time</th></tr>
-<tr><td><b>B1. MVP, manual fulfilment</b></td><td>Template gallery, template pages with preview video, selfie upload, 18+ and consent checkboxes, pay per video through normal Shopify checkout. Orders arrive tagged with the selfies attached; the video is made with an AI tool, watermarked and emailed. Includes a step-by-step fulfilment guide and email templates.</td><td class="n price">$700</td><td class="n">4–5 days</td></tr>
-<tr><td><b>B2. Fully automated platform</b></td><td>Private Shopify app: secure uploads, automatic generation on payment, watermarking, private download and share page, delivery email, admin dashboard (queue, retry, manual override, cost per order), new templates added from Shopify admin without code, selfies deleted after 7 days. Switchable AI provider.</td><td class="n price">$3,200</td><td class="n">+2–3 weeks</td></tr>
-<tr><td><b>B3. Credits (add-on to B2)</b></td><td>Credit packs (e.g. 1, 3 or 5 videos) sold as Shopify products, balance on the customer account, one credit per video</td><td class="n price">$600</td><td class="n">+3–4 days</td></tr>
-<tr><td><b>Extra templates</b></td><td>Each new template after the first: prompt design, testing and product page</td><td class="n price">$150 each</td><td class="n">1–2 days</td></tr>
-</table>
-<p class="small">The first template, built from the client's reference video ("Headliner"), is included in B1 and B2.</p>
+<!-- PAGE 4: VALUATION -->
+<section class="page tight">
+  <div class="top"><div class="logo">AXORAA<sup>&copy;</sup></div><div class="sec">SECTION_03 // VALUATION</div></div>
+  <p class="eyebrow">07 // ITEMIZED BREAKDOWN</p>
+  <h2>Itemized Valuation</h2>
+  <p class="lead">One fixed price covering the full website redesign and the AI Studio MVP. Green rows are the AI template feature, shown separately.</p>
+  <div class="tbl">
+    <div class="hd"><b>PROJECT BREAKDOWN</b><span>TOTAL: $3,500 USD</span></div>
+    <table>
+      <tr><th style="width:30%">Deliverable</th><th>Scope</th><th class="r">Investment</th></tr>
+      <tr><td>Art Direction &amp; Mobile-First UI/UX</td><td>Streetwear + Vice City design system, all page designs</td><td class="r">$450</td></tr>
+      <tr><td>Shopify Theme: Home, Lookbook, About, Contact</td><td>Custom sections editable in the theme editor, header, footer, global pages</td><td class="r">$700</td></tr>
+      <tr><td>Shop / Catalog &amp; Checkout</td><td>Collections, variants, search and filters, cart drawer, express checkout</td><td class="r">$600</td></tr>
+      <tr><td>QR Code / Interactive Hub</td><td>Episode pages, early drops, countdown, unlock reveal, QR files</td><td class="r">$300</td></tr>
+      <tr><td>Payments, Shipping &amp; Store Setup</td><td>Shopify Payments, Shop Pay, shipping rates, taxes, notifications</td><td class="r">$150</td></tr>
+      <tr><td>SEO, Speed &amp; QA Testing</td><td>Basic SEO, performance, cross-device testing</td><td class="r">$250</td></tr>
+      <tr class="subt"><td>WEBSITE SUBTOTAL</td><td></td><td class="r">$2,450</td></tr>
+      <tr class="g"><td>AI Viral Template Page &amp; MVP</td><td>Template gallery, selfie upload, consent, pay per video and packs, order flow, fulfilment guide, emails</td><td class="r">$700</td></tr>
+      <tr class="g"><td>AI Model Research &amp; First Template</td><td>Model testing, "Headliner" template prompt, watermark workflow, provider setup in client's name</td><td class="r">$350</td></tr>
+      <tr class="subt"><td>AI TEMPLATE FEATURE SUBTOTAL</td><td></td><td class="r">$1,050</td></tr>
+      <tr><td>Unlimited Reasonable Revisions</td><td>During development, within this scope</td><td class="r">INCLUDED</td></tr>
+      <tr><td>Ownership Handover</td><td>Theme files, assets, documentation, admin guide</td><td class="r">INCLUDED</td></tr>
+    </table>
+    <div class="ft"><b>TOTAL PROJECT INVESTMENT</b><span>$3,500</span></div>
+  </div>
+  <p class="sub">08 // PAYMENT MILESTONES</p>
+  <div class="tbl"><table>
+    <tr><th style="width:30%">Milestone</th><th>Delivery gate</th><th class="r">Amount</th></tr>
+    <tr><td>01 // Kickoff Advance (40%)</td><td>Agreement signed, project planning, design start</td><td class="r">$1,400</td></tr>
+    <tr><td>02 // Design &amp; AI MVP (30%)</td><td>Approved design, Home page and AI Studio MVP on preview</td><td class="r">$1,050</td></tr>
+    <tr><td>03 // Launch (30%)</td><td>All pages complete, testing sign-off, go-live and handover</td><td class="r">$1,050</td></tr>
+  </table></div>
+  <p class="small" style="margin-top:6px">Payment by international bank transfer; details are provided on each invoice.</p>
+  <div class="foot"><span>AXORAA // LUCCI LOCS</span><span>PAGE 04 // 05</span></div>
+</section>
 
-<h3>Packages</h3>
-<div class="pk">
-  <div class="rec"><span class="tag">Recommended start</span><b>$3,500</b><strong>Launch</strong><br><small>A + B1. Live in 2–3 weeks</small></div>
-  <div><b>$6,500</b><strong>Full</strong><br><small>A + B1 + B2. Saves $200</small></div>
-  <div><b>$7,000</b><strong>Full + Credits</strong><br><small>A + B1 + B2 + B3</small></div>
-</div>
-<p>We recommend launching with <b>A + B1</b>. It tests demand with real orders at almost no running cost. B2 can be switched on once the template is proven: the storefront is built so it plugs in without a redesign.</p>
-
-<h2>3. Timeline</h2>
-<table>
-<tr><th style="width:22%">When</th><th>Delivered</th></tr>
-<tr><td><b>Week 1</b></td><td>Design system, header and footer, Home, <b>AI Studio MVP</b> (first priority), first template from the reference video</td></tr>
-<tr><td><b>Week 2</b></td><td>Catalog, product pages, search and cart; Lookbook and Reviews; QR Hub and QR files; About; Contact</td></tr>
-<tr><td><b>Week 3</b></td><td>Revisions, SEO, speed, mobile testing, payments and shipping setup, <b>launch</b></td></tr>
-<tr><td><b>Weeks 4–6 (B2)</b></td><td>Automated AI app, provider integration, testing with real orders, handover</td></tr>
-</table>
-<p>The client gets a private preview link at the end of each week. Nothing goes live without the client's approval.</p>
-
-<h2>4. Payment milestones</h2>
-<div class="two">
-<div><h3>Launch package (A + B1)</h3><table><tr><td>To start</td><td class="n">40%</td></tr><tr><td>Design approval (Home + AI Studio preview)</td><td class="n">30%</td></tr><tr><td>At launch</td><td class="n">30%</td></tr></table></div>
-<div><h3>B2 automated platform</h3><table><tr><td>To start</td><td class="n">40%</td></tr><tr><td>Automated generation working on test orders</td><td class="n">40%</td></tr><tr><td>At handover</td><td class="n">20%</td></tr></table></div>
-</div>
-
-<h2>5. Running costs (paid directly by the client)</h2>
-<table>
-<tr><th>Service</th><th>Approx. cost</th><th>Notes</th></tr>
-<tr><td>Shopify plan</td><td>from ~$39/mo</td><td>Already paid today; lower on annual billing</td></tr>
-<tr><td>Payment processing</td><td>~2.9% + 30¢ per order</td><td>Standard Shopify Payments rate, US cards</td></tr>
-<tr><td>Reviews app</td><td>$0–15/mo</td><td>e.g. Judge.me free tier</td></tr>
-<tr><td>Domain</td><td>~$15–20/yr</td><td>Already owned</td></tr>
-<tr><td><b>MVP (B1)</b></td><td><b>$0 extra</b></td><td>Only AI tool credits per video (below)</td></tr>
-<tr><td>B2 hosting</td><td>~$5–25/mo</td><td>Railway, Render or Fly.io</td></tr>
-<tr><td>B2 video storage</td><td>~$0–5/mo</td><td>Cloudflare R2; files auto-deleted after 7 days</td></tr>
-<tr><td>B2 email delivery</td><td>$0–20/mo</td><td>Free tiers cover low volume</td></tr>
-<tr class="tot"><td>AI generation</td><td>~$1–4 per video</td><td>Pay as you go. At $15–20 per video the margin is large</td></tr>
-</table>
-<p><b>No recurring management fee from us.</b> Optional support can be quoted separately later.</p>
-
-<h2>6. AI models and cost per video</h2>
-<p>All provider, hosting and storage accounts are opened in the client's name. The app can switch providers with one setting, so there is no lock-in. Rates are the providers' published prices as of late 2026 and will be re-checked before launch.</p>
-<table>
-<tr><th>Model (provider)</th><th>Best for</th><th>Rate</th><th class="n">10-sec video*</th></tr>
-<tr><td><b>Kling 4.0 Reference</b> (fal.ai)</td><td>Best face likeness from selfies; uses product images as references</td><td>$0.157/s at 720p</td><td class="n">~$1.60–2.40</td></tr>
-<tr><td><b>Gemini Omni 1.2 Flash</b> (Google)</td><td>Person and product reference images</td><td>~$0.07/s at 720p</td><td class="n">~$0.70–1.00</td></tr>
-<tr><td><b>Veo 3.1 Lite</b> (Google / fal.ai)</td><td>Cheapest; animates a prepared first frame</td><td>$0.03–0.08/s</td><td class="n">~$0.40–0.90</td></tr>
-<tr><td><b>Face-swap API</b> (e.g. Magic Hour)</td><td>Keeps the original template footage exactly, swaps the face</td><td>Credit based</td><td class="n">~$1–3</td></tr>
-</table>
-<p class="small">*Including one retry, the realistic all-in cost is about $1–4 per video.</p>
-<p><b>Recommendation:</b> Kling 4.0 Reference for quality, Gemini Omni Flash as the lower-cost fallback, and face-swap for templates that must copy the reference video shot for shot. We will test all of them on the Headliner template and choose on results.</p>
-
-<h2>7. Technical limitations and risks</h2>
-<ol>
-<li><b>AI isn't 100% consistent.</b> Likeness, hands and logo details can vary. We use tuned prompts, photo tips, a quality check (manual in the MVP, retry button in B2) and add the real logo and watermark after generation.</li>
-<li><b>Clip length.</b> Models produce about 5–15 seconds per clip; longer videos join several clips, which costs more and takes longer.</li>
-<li><b>Generation time</b> is 1–5 minutes, so videos are delivered by email link, not instantly.</li>
-<li><b>Provider safety filters</b> may reject some photos (minors, celebrities, unclear faces). The customer re-uploads or is refunded.</li>
-<li><b>"GTA-inspired" only.</b> No Rockstar/GTA logos, names, fonts, characters or screenshots in the site or AI prompts. The look is built from original 80s Miami design elements.</li>
-<li><b>Commercial rights.</b> The client must own or license each template's reference video, music and footage. Templates copied from other creators may not be cleared for commercial use.</li>
-<li><b>Privacy.</b> Selfies are sensitive (biometric laws in some US states, e.g. Illinois). We include explicit consent, 18+ confirmation, auto-deletion after 7 days and privacy-policy wording; a lawyer's review is recommended.</li>
-<li><b>Store content.</b> The live store currently shows mainly sunglasses. Products and photos for hats, jerseys, shorts and accessories need to be supplied. Product photography is not included.</li>
-<li><b>Revisions.</b> Unlimited reasonable revisions means unlimited small changes within this scope during the project. New pages or features are quoted separately.</li>
-</ol>
-
-<h2>8. Ownership</h2>
-<p>On completion the client owns everything: the theme (in their store), the private app (installed on their store), all source code (Git repository handed over), domain, store, design assets, and every third-party account opened in their name.</p>
-
-<h2>9. What we need to start</h2>
-<div class="two">
-<ul><li>Collaborator access to the Shopify store</li><li>Logo, brand fonts, product photos, campaign images</li><li>Confirmation of rights for the reference video and music</li></ul>
-<ul><li>Brand story text, support email, social links</li><li>Launch product list and categories</li><li>Package approval and first payment</li></ul>
-</div>
-
-<div class="call" style="margin-top:14px">A clickable concept of the new store and the AI Studio flow is ready to view. Ask us for the link.</div>
-<p class="small" style="margin-top:14px">Third-party costs are estimates billed by the providers, not by us. This quotation is valid for 30 days from the date above.</p>
+<!-- PAGE 5: TIMELINE, COSTS, EXTRAS, TERMS -->
+<section class="page">
+  <div class="top"><div class="logo">AXORAA<sup>&copy;</sup></div><div class="sec">SECTION_04 // DELIVERY_&amp;_TERMS</div></div>
+  <div class="grid2" style="gap:14px">
+    <div>
+      <p class="eyebrow">09 // TIMELINE</p>
+      <h2 style="font-size:15pt">2&ndash;3 Weeks</h2>
+      <div class="time">
+        <div class="row"><span class="n">01</span><div><b>Design &amp; AI Studio</b><span class="w">WEEK 1</span>Design system, Home, AI Studio MVP and the Headliner template.</div></div>
+        <div class="row"><span class="n">02</span><div><b>Store &amp; Pages</b><span class="w">WEEK 2</span>Catalog, product pages, cart, Lookbook, QR Hub, About, Contact.</div></div>
+        <div class="row"><span class="n">03</span><div><b>Testing &amp; Launch</b><span class="w">WEEK 3</span>Revisions, SEO, speed, payments and shipping, go-live.</div></div>
+      </div>
+    </div>
+    <div>
+      <p class="eyebrow">10 // RUNNING COSTS</p>
+      <h2 style="font-size:15pt">Paid by Client</h2>
+      <div class="tbl"><table>
+        <tr><td>Shopify plan</td><td class="r">from ~$39/mo</td></tr>
+        <tr><td>Payment processing</td><td class="r">~2.9% + 30&cent;</td></tr>
+        <tr><td>Reviews app</td><td class="r">$0&ndash;15/mo</td></tr>
+        <tr><td>Domain</td><td class="r">~$15&ndash;20/yr</td></tr>
+        <tr><td>AI generation</td><td class="r">~$1&ndash;4/video</td></tr>
+        <tr class="g"><td>AXORAA management fee</td><td class="r">$0</td></tr>
+      </table></div>
+    </div>
+  </div>
+  <p class="sub">11 // TECHNICAL LIMITATIONS</p>
+  <div class="grid3">
+    <div class="card"><p><b>AI consistency.</b> Likeness, hands and logos can vary; each video is quality-checked and the logo and watermark are added after generation.</p></div>
+    <div class="card"><p><b>Length &amp; time.</b> Models make ~5&ndash;15 s clips in 1&ndash;5 min; videos are delivered by email link, not instantly.</p></div>
+    <div class="card"><p><b>Inspired look only.</b> No Rockstar/GTA logos, names, fonts or characters in the site or prompts. Selfies are deleted after delivery.</p></div>
+  </div>
+  <p class="sub">12 // EXTRAS (COST ON REQUEST)</p>
+  <div class="tbl"><table>
+    <tr><td>Fully automated AI platform (private Shopify app: auto generation, watermark, delivery, admin dashboard)</td><td class="r">On request</td></tr>
+    <tr><td>Automatic credit wallet on customer accounts</td><td class="r">On request</td></tr>
+    <tr><td>Additional AI video templates</td><td class="r">On request</td></tr>
+    <tr><td>Product photography, campaign visuals and copywriting</td><td class="r">On request</td></tr>
+    <tr><td>Monthly maintenance and support plan</td><td class="r">On request</td></tr>
+    <tr><td>Extra pages, paid apps or custom integrations</td><td class="r">On request</td></tr>
+  </table></div>
+  <p class="sub">13 // TERMS &amp; ACCEPTANCE</p>
+  <p class="small" style="margin:0 0 6px">Scope is limited to this quotation; changes are quoted separately. Full ownership transfers on the final payment. Third-party costs are billed by the providers. Client feedback within 3 business days keeps the timeline. Portfolio: www.axoraa.tech (live e-commerce links shared with this quotation). Valid for 30 days.</p>
+  <div class="sign">
+    <div class="card"><h4>For AXORAA</h4>Sign:<span class="box"></span> &nbsp;Date:<span class="box s"></span></div>
+    <div class="card"><h4>For Lucci Locs</h4>Sign:<span class="box"></span> &nbsp;Date:<span class="box s"></span></div>
+  </div>
+  <div class="foot"><span>AXORAA // LUCCI LOCS</span><span>PAGE 05 // 05</span></div>
+</section>
 </body></html>

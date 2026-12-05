@@ -1,6 +1,6 @@
 # Lucci Locs: Shopify redesign + AI video templates
 
-- `docs/quotation.md`: client-facing proposal, quotation and cost estimate (draft)
+- `docs/AXORAA_Quotation_Lucci_Locs.pdf`: client quotation (source: docs/quotation.html)
 - `docs/plan.md`: Checkpoint 1 technical plan and open questions
 - `theme/`: custom Shopify theme (Horizon-based), not started
 - `app/`: Phase 2 private Shopify app (AI generation), not started
